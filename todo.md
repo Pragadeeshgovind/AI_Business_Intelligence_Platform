@@ -1,0 +1,29 @@
+# Project TODO
+
+- [x] Define Drizzle tables for business metrics, saved reports, KPI alerts, user preferences, and AI insight history.
+- [x] Add secure query helpers and protected tRPC procedures for dashboard data, reports, alerts, preferences, and scenario calculations.
+- [x] Provide a user-invoked, idempotent workspace initialization flow with realistic representative business records.
+- [x] Create a dark DashboardLayout with collapsible role-aware navigation, active states, responsive behavior, profile controls, and protected routes.
+- [x] Build an animated dashboard homepage with KPI cards and Recharts line, bar, pie, and area visualizations.
+- [x] Build a data explorer with date filters, sorting, search, pagination, and CSV export.
+- [x] Build an AI insights workspace with server-side natural-language business analysis and a chat transcript.
+- [x] Build a decision support workspace with scenario sliders and live projected charts.
+- [x] Build an alert center with configurable thresholds, status changes, and in-app notification feed.
+- [x] Build a reports workspace for generating, viewing, managing, and tracking analytical reports.
+- [x] Add explicit query error-state UI across the dashboard, explorer, insights, scenario, alerts, reports, settings, and administrator experiences.
+- [x] Expand Vitest coverage for workspace setup, explorer filtering, alerts, reports, preferences, insights preconditions, and role enforcement.
+- [ ] Sign in with Manus in preview and verify all protected routes on desktop and mobile, including charts, filters, reports, alerts, scenario tools, and settings.
+- [ ] Verify role-based behavior with authenticated analyst and administrator identities, then address any access-control issues found.
+- [x] Add a polished standalone Manus OAuth login page with clear product value, trust cues, and a working sign-in action.
+- [x] Strengthen first-use onboarding with guided entry points and setup guidance across the login and dashboard experiences.
+- [x] Verify the `/login` page at a mobile viewport and confirm its layout, CTA, and copy remain usable.
+- [x] Re-run final responsive verification for both `/login` and `/` at desktop and mobile viewports after the final login-state refinement.
+- [x] Save a new checkpoint after the login and effectiveness refinements are validated.
+- [x] Add additional workspace sections for decision queue, team activity, and data-quality monitoring.
+- [x] Connect team activity and data-quality workspace controls to protected data-backed procedures rather than simulated local actions.
+- [x] Add explicit empty states for decision queue, team activity, and data-quality sections.
+- [x] Add automated coverage for workspace operation procedures and their persisted state transitions.
+- [x] Add automated coverage for workspace-operation UI feedback selection, including loading, error, empty, pending, and success states.
+- [x] Include client-side workspace feedback tests in the Vitest discovery configuration.
+- [x] Save a new checkpoint containing the persisted workspace-operation controls, feedback-state component, client tests, and test-discovery configuration.
+- [ ] Create a single ZIP archive of the project source, configuration, and database migration files for download.
